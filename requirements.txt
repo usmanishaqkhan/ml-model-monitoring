@@ -1,0 +1,5 @@
+# Core toolkit: Python 3.10+ standard library only (metrics from scratch).
+# Optional extras for your own experiments:
+# numpy>=1.26
+# scikit-learn>=1.4
+# matplotlib>=3.8   # to plot reliability.csv / coverage_risk.csv
